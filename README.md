@@ -138,20 +138,4 @@ Because insider-threat data is imbalanced, the main evaluation metrics are:
 
 Raw accuracy is kept secondary.
 
-## GitHub Upload Notes
-
-This repo is cleaned for submission. The following are intentionally excluded from Git:
-
-- virtual environment files
-- cached Python files
-- generated artifacts
-- generated PPT exports
-- local-only archived files
-
-That keeps the GitHub upload focused on evaluator-relevant code, docs, and the final web console.
-
-## Presentation Note
-
-If judges ask about labels, say this clearly:
-
 `This is a working email-focused insider-threat prototype built on the currently available CERT dataset scope, with proxy evaluation until full answer labels and additional log sources are integrated.`
